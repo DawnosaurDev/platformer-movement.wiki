@@ -1,1 +1,0 @@
-[PlatformerMovement Class (https://github.com/DawnosaurDev/platformer-movement/wiki/PlayerMovement-Class)]
