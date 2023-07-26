@@ -5,7 +5,10 @@
 # Getting Started
 ### Run  
 ``` c#
-    float targetSpeed = _moveInput.x * Data.runMaxSpeed;
+float targetSpeed = _moveInput.x * Data.runMaxSpeed;
+float speedDif = targetSpeed - RB.velocity.x;
+float movement = speedDif * accelRate;
+RB.AddForce(movement * Vector2.right, ForceMode2D.Force);
 ```
 ### Jump
 ### Wall Jump
