@@ -1,1 +1,1 @@
-[[[link](https://github.com/DawnosaurDev/platformer-movement/wiki/PlayerMovement-Class)]]
+[[[PlatformerMovement Class](https://github.com/DawnosaurDev/platformer-movement/wiki/PlayerMovement-Class)]]
