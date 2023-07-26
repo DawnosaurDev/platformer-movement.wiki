@@ -25,8 +25,6 @@ The `PlayerMovement` class is responsible for handling the movement and physics 
 - `_frontWallCheckPoint`: A transform representing the position to check for contact with the front wall (facing the player).
 - `_backWallCheckPoint`: A transform representing the position to check for contact with the back wall (opposite direction of the player).
 - `_wallCheckSize`: A Vector2 representing the size of the wall check box.
-
-### Layers & Tags
 - `_groundLayer`: A LayerMask defining the ground layer(s) that the player can stand on.
 
 ### Methods
