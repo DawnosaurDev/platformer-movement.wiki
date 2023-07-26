@@ -6,7 +6,7 @@
 * Why shouldn't you use it?
 # Getting Started
 ### Run  
-``` kotlin
+``` javascript
 float targetSpeed = _moveInput.x * Data.runMaxSpeed;
 float speedDif = targetSpeed - RB.velocity.x;
 float movement = speedDif * accelRate;
